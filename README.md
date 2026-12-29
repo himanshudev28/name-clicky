@@ -52,6 +52,15 @@ MacPilot.app ──spawns──▶ claude -p  (stream-json, your login)
 - **Screenshot attach** — 📷 sends your screen with a message (optional).
 - **Private** — runs `claude` in its own workspace so transcripts never mix with yours.
 
+## How It Works
+
+```mermaid
+flowchart LR
+    U["Menu-Bar Prompt / Shortcut"] --> MP["MacPilot (Swift)"]
+    MP --> CC["Claude Code CLI Login"]
+    CC --> ACT["Local macOS Actions & Replies"]
+```
+
 ## 📦 Install & build
 
 Requires macOS 14+, Apple Silicon, Swift toolchain (Command Line Tools are enough), and [Claude Code](https://claude.com/claude-code) logged in.
@@ -75,9 +84,13 @@ curl -L -o ~/Library/Application\ Support/MacPilot/Models/ggml-small-q5_1.bin \
   https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin
 ```
 
-## ⚙️ Settings
+<details>
+<summary><b>Settings & privacy details</b></summary>
 
 General · Claude (model, effort, safety mode, Chrome extension, max steps, custom instructions) · Voice · Permissions · Storage (clear screenshots & history).
+
+</details>
+
 
 ## 🔐 Privacy & safety
 
