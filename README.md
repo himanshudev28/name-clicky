@@ -13,6 +13,10 @@ A macOS menu-bar AI assistant powered by **your own Claude Code login** — no A
 
 *Inspired by [farzaa/clicky](https://github.com/farzaa/clicky).*
 
+<br>
+
+<img src="docs/banner.jpg" width="840" alt="MacPilot — Menu-Bar AI Assistant for macOS">
+
 </div>
 
 ---
